@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Calon Front-End Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <h1 class="welcome-text">Welcome to Portofolio <span id="nama">Felicia</span></h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="about" class="section">
+    <h2>About Me</h2>
+    <div class="about-container">
+        <img src="foto-diri.jpg" alt="Foto Diri" class="profile-img"> 
+        
+        <div class="bio">
+            <p>Nama saya Felicia Arista Fran. Saya lahir di Pekalongan, Jawa Tengah pada tanggal 31 Maret 2007. Saya adalah lulusan S1 Computer Science Binus University. Saya merupakan pribadi yang bertanggung jawab, disiplin, komunikatif, dan memiliki komitmen tinggi terhadap pekerjaan. Saya terbuka terhadap masukan dan senang mempelajari hal baru, juga siap berkembang di lingkungan kerja yang profesional. Saya percaya bahwa konsistensi dan kemauan untuk terus berkembang adalah kunci dalam menghasilkan kinerja yang baik.</p>
+        </div> </div> <div class="education-section">
+        <h3 class="edu-title">Riwayat Pendidikan</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Tahun</th>
+                    <th>Deskripsi Pendidikan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>2011 - 2013</td><td>TK Satyawiguna Pekalongan</td></tr>
+                <tr><td>2013 - 2017</td><td>SD Satyawiguna Pekalongan (kelas 1-4)</td></tr>
+                <tr><td>2017 - 2019</td><td>SD Panyingkiran 01 Sumedang (kelas 5-6)</td></tr>
+                <tr><td>2019 - 2022</td><td>SMPN 1 Sumedang</td></tr>
+                <tr><td>2022 - 2025</td><td>SMAN 1 Sumedang</td></tr>
+                <tr><td>2025 - 2029</td><td>S1 Computer Science - Binus University</td></tr>
+            </tbody>
+        </table>
+
+        <h3 class="edu-title">Skills & Languages</h3>
+        <div class="skills">
+            <span>HTML (basic)</span> <span>CSS (basic)</span> <span>C (basic)</span> 
+            <span>VS Code (basic)</span> <span>Microsoft Office (Word, Excel, PPT)</span> <span>Google Workspace (Docs, Sheets, Forms, Meet, Drive)</span>
+        </div>
+    </div>
+</section>
+
+        <section id="portfolio" class="section gray-bg">
+            <h2>Portfolio</h2>
+            <div class="portfolio-grid">
+                <a href="https://github.com/feliciaaristaa/project-alpro-lab" target="_blank" class="project-card-simple">
+                    <h3>Project Lab</h3>
+                    <span>Lihat di GitHub &rarr;</span>
+                </a>
+
+                <a href="https://github.com/feliciaaristaa/TPM_FE_MiniProject_Felicia_Arista_Fran_16" target="_blank" class="project-card-simple">
+                    <h3>Project TPM 1</h3>
+                    <span>Lihat di GitHub &rarr;</span>
+                </a>
+
+                <a href="https://github.com/feliciaaristaa/TPM_FE_MiniProject_2_Felicia_16" target="_blank" class="project-card-simple">
+                    <h3>Project TPM 2</h3>
+                    <span>Lihat di GitHub &rarr;</span>
+                </a>
+
+                <a href="https://github.com/feliciaaristaa/TPM_FE_MiniProject_3_Felicia_16" target="_blank" class="project-card-simple">
+                    <h3>Project TPM 3</h3>
+                    <span>Lihat di GitHub &rarr;</span>
+                </a>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <h2>Contact</h2>
+            <form class="contact-form">
+                <input type="text" placeholder="Nama Lengkap" required>
+                <input type="email" placeholder="Email (Contoh: user@gmail.com)" required>
+                <input type="url" placeholder="Link LinkedIn (https://linkedin.com/in/...)" required>
+                
+                <textarea placeholder="Comment" rows="5"></textarea>
+                <button type="submit" class="btn-submit">Send Message</button>
+
+                <p id="pesanBerhasil" style="display:none; color: rgba(42, 41, 41, 0.756); margin-top: 10px; font-weight: bold; text-align: center;">
+    Pesan berhasil dikirim! Terima kasih.
+</p>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Portofolio for PT Londo Bell Recruitment</p>
+    </footer>
+
+<script>
+    const form = document.querySelector('.contact-form');
+    const pesan = document.getElementById('pesanBerhasil');
+
+    form.addEventListener('submit', function(e) {
+        e.preventDefault(); 
+        pesan.style.display = 'block';
+        form.reset();
+        setTimeout(() => {
+            pesan.style.display = 'none';
+        }, 3000); 
+    });
+</script>
+
+</body>
+</html>
